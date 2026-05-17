@@ -19,7 +19,6 @@ Maven
 VS Code or IntelliJ IDEA
 Web Browser (Chrome recommended)
 
-
 Step 1: Install Java
 Download and install Java JDK:
 Oracle JDK Download
@@ -53,3 +52,71 @@ Run command:
 mvn spring-boot:run
 Server starts on:
 http://localhost:8080
+
+Step 6: Frontend Setup
+Inside frontend folder create:
+index.html
+style.css
+script.js
+Open:
+index.html
+
+Step 7: Connect Frontend with Backend
+In script.js:
+fetch("http://localhost:8080/chat")
+
+Step 8: Test the Application
+Open chatbot UI
+Type message
+Click Send
+Bot replies automatically
+
+🔮 Future Improvements
+
+1. OpenAI API Integration
+Integrate advanced AI models like OpenAI ChatGPT or Google Gemini API for more intelligent and human-like conversations.
+
+2. Voice Assistant Feature
+Add speech-to-text and text-to-speech functionality so users can communicate using voice commands.
+
+3. Database Integration
+Connect the chatbot with MySQL database to store:
+User information
+Chat history
+Conversation records
+
+4. User Authentication System
+Implement login and registration functionality with secure authentication.
+
+5. Multi-Language Support
+Enable chatbot communication in multiple languages such as:
+English
+Hindi
+Marathi
+
+6. AI Learning Capability
+Improve chatbot intelligence using:
+Machine Learning
+Natural Language Processing (NLP)
+Deep Learning
+
+
+🙋‍♂️ Support
+The support system helps users with:
+
+Project installation
+Setup configuration
+Backend and frontend integration
+API connection issues
+Bug fixing and troubleshooting
+Feature enhancement guidance
+
+
+🏆 Acknowledgments
+
+Developed using Java Spring Boot, HTML, CSS, and JavaScript.
+Uses REST API for frontend and backend communication.
+Provides real-time messaging functionality.
+Generates automated AI-like responses based on user input.
+Responsive user interface for desktop and mobile devices.
+Implemented asynchronous API calls using Fetch API.
